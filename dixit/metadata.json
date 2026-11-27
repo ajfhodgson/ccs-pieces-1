@@ -1,0 +1,14 @@
+    {
+      "title": "Dixit Dominus I",
+      "subtitle": "",
+      "credits": [
+        "MP3s downloaded from Choralia"
+      ],
+      "stems": [
+        { "key": "tutti", "file": "dixit-all.mp3" },
+        { "key": "soprano", "file": "dixit-sop1.mp3" },
+        { "key": "alto", "file": "dixit-alto.mp3" },
+        { "key": "tenor", "file": "dixit-tenor.mp3" },
+        { "key": "bass", "file": "dixit-bass.mp3" }
+      ]
+    }

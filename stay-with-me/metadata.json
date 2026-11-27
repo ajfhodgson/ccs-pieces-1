@@ -1,0 +1,12 @@
+    {
+      "title": "Stay with me",
+      "subtitle": "Taise chant for Maundy Thursday by Jacques Berthier",
+      "credits": [ "Jacques Berthier" ],
+      "stems": [
+        { "key": "tutti", "file": "Stay With Me - Tutti.mp3" },
+        { "key": "soprano", "file": "Stay With Me - Sop.mp3" },
+        { "key": "alto", "file": "Stay With Me - Alto.mp3" },
+        { "key": "tenor", "file": "Stay With Me - Tenor.mp3" },
+        { "key": "bass", "file": "Stay With Me - Bass.mp3" }
+      ]
+    }
