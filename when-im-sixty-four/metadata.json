@@ -1,0 +1,12 @@
+    {
+      "title": "When I'm Sixty-Four",
+      "subtitle": "Lennon & McCartney, Arranged for SATB",
+      "credits": [ "Lennon/McCartney" ],
+      "stems": [
+        { "key": "tutti", "file": "When I'm Sixty-Four-Tutti.mp3" },
+        { "key": "soprano", "file": "When I'm Sixty-Four-Sop.mp3" },
+        { "key": "alto", "file": "When I'm Sixty-Four-Alto.mp3" },
+        { "key": "tenor", "file": "When I'm Sixty-Four-Tenor.mp3" },
+        { "key": "bass", "file": "When I'm Sixty-Four-Bass.mp3" }
+      ]
+    }
